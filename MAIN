@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PerksHub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">
+        <img src="logo.png" alt="PerksHub Logo" />
+        <h1>PERKSHUB</h1>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search perks, deals, or coupons..." />
+        <button>🔍</button>
+      </div>
+
+      <div class="hamburger" id="hamburger">☰</div>
+
+      <nav class="dropdown-menu" id="dropdownMenu">
+        <a href="#">Home</a>
+        <a href="#">Perks News</a>
+        <a href="#">Templates</a>
+        <a href="#">iCoupon</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="updates-slider">
+        <div class="slider">
+          <div class="slides">
+            <img src="https://uploads.onecompiler.io/444h6en3j/444h6fnac/UPDATE1.PNG" alt="Update 1" />
+            <img src="update2.jpg" alt="Update 2" />
+            <img src="update3.jpg" alt="Update 3" />
+            <img src="update4.jpg" alt="Update 4" />
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section">
+        <h2>Welcome to PerksHub</h2>
+        <p>
+          Stay updated with the latest perks, templates, and exclusive iCoupons. 
+          Discover amazing deals and productivity tools — all in one hub.
+        </p>
+      </section>
+
+      <p id="currentTime" class="time-display"></p>
+    </main>
+
+    <footer>
+      <p>© 2025 PerksHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
